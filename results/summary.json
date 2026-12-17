@@ -1,0 +1,138 @@
+{
+  "shape": [
+    256,
+    256
+  ],
+  "pixels": 65536,
+  "min": 3,
+  "max": 238,
+  "mean": 98.17778015136719,
+  "peak_gray": 23,
+  "peak_count": 581,
+  "metrics": [
+    {
+      "noise": "sp_02",
+      "method": "noisy",
+      "MSE": 404.459696,
+      "PSNR_dB": 22.062051097697747
+    },
+    {
+      "noise": "sp_02",
+      "method": "average",
+      "MSE": 111.362384,
+      "PSNR_dB": 27.663418413047054
+    },
+    {
+      "noise": "sp_02",
+      "method": "median",
+      "MSE": 53.176816,
+      "PSNR_dB": 30.873580307875077
+    },
+    {
+      "noise": "sp_02",
+      "method": "bilateral",
+      "MSE": 412.700464,
+      "PSNR_dB": 21.9744540371202
+    },
+    {
+      "noise": "sp_05",
+      "method": "noisy",
+      "MSE": 1010.92896,
+      "PSNR_dB": 18.083597229465383
+    },
+    {
+      "noise": "sp_05",
+      "method": "average",
+      "MSE": 204.64608,
+      "PSNR_dB": 25.020769307269543
+    },
+    {
+      "noise": "sp_05",
+      "method": "median",
+      "MSE": 59.197504,
+      "PSNR_dB": 30.407769653253848
+    },
+    {
+      "noise": "sp_05",
+      "method": "bilateral",
+      "MSE": 981.456,
+      "PSNR_dB": 18.212095265045164
+    },
+    {
+      "noise": "sp_10",
+      "method": "noisy",
+      "MSE": 1994.463936,
+      "PSNR_dB": 15.13254173086328
+    },
+    {
+      "noise": "sp_10",
+      "method": "average",
+      "MSE": 371.316896,
+      "PSNR_dB": 22.433356495285892
+    },
+    {
+      "noise": "sp_10",
+      "method": "median",
+      "MSE": 70.76472,
+      "PSNR_dB": 29.632635682640576
+    },
+    {
+      "noise": "sp_10",
+      "method": "bilateral",
+      "MSE": 1921.626128,
+      "PSNR_dB": 15.294114657460698
+    },
+    {
+      "noise": "gaussian_15",
+      "method": "noisy",
+      "MSE": 219.911296,
+      "PSNR_dB": 24.708328228919786
+    },
+    {
+      "noise": "gaussian_15",
+      "method": "average",
+      "MSE": 82.09072,
+      "PSNR_dB": 28.987862960820237
+    },
+    {
+      "noise": "gaussian_15",
+      "method": "median",
+      "MSE": 98.450384,
+      "PSNR_dB": 28.198629464500883
+    },
+    {
+      "noise": "gaussian_15",
+      "method": "bilateral",
+      "MSE": 68.01712,
+      "PSNR_dB": 29.804621219008407
+    }
+  ],
+  "parameters": [
+    {
+      "size": 7,
+      "sigma_s": 3,
+      "sigma_r": 10.0,
+      "MSE": 151.577504,
+      "PSNR_dB": 26.324456095297645
+    },
+    {
+      "size": 7,
+      "sigma_s": 3,
+      "sigma_r": 30.0,
+      "MSE": 68.01712,
+      "PSNR_dB": 29.804621219008407
+    },
+    {
+      "size": 7,
+      "sigma_s": 3,
+      "sigma_r": 60.0,
+      "MSE": 96.660256,
+      "PSNR_dB": 28.278324198556533
+    }
+  ],
+  "runtime": {
+    "Python": "3.12.16",
+    "NumPy": "2.3.5",
+    "Pillow": "13.0.0"
+  }
+}
