@@ -1,0 +1,16 @@
+# 个人报告在本地单独提交，不上传到公开仓库
+*.docx
+*.pdf
+*.zip
+使用说明.txt
+提交清单.txt
+GitHub链接.txt
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+~$*
+debug.log
